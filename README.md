@@ -13,3 +13,9 @@ Software Engineer driven by strong fundamental principles and problem-solving. S
 
 ### Extras
 [![My Skills](https://skillicons.dev/icons?i=figma,arduino)](https://skillicons.dev)
+
+---
+
+My Favourite Graphic Libraries:
+- [Dear ImGui](https://github.com/ocornut/imgui)
+- [Raylib](https://github.com/raysan5/raylib)
